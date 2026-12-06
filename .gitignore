@@ -1,0 +1,11 @@
+# Entorno y caché
+.venv/
+__pycache__/
+
+# Datos personales y de uso (no se suben)
+conversaciones/
+respaldos/
+settings.json
+archivos_creados.json
+ultimo_error.txt
+*.log

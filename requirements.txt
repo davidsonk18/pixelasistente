@@ -1,0 +1,10 @@
+pywebview==6.2.1
+faster-whisper==1.2.1
+av>=11,<19            # faster-whisper 1.2 no funciona con PyAV 19
+sounddevice==0.5.6
+numpy==2.5.5
+ddgs==9.16.1
+edge-tts==7.4.2
+# DLLs de CUDA para whisper en GPU (NVIDIA)
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.29.0.40
